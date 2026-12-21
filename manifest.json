@@ -1,0 +1,14 @@
+{
+    "schemaVersion": 1,
+    "latestVersionName": "2.3.0",
+    "latestVersionCode": 26,
+    "minSupportedVersionCode": 25,
+    "updateLevel": "normal",
+    "changelog": "Helpdesk BPSI v2.3.0 (bootstrap): aplikasi otomatis mengambil alamat server trial terbaru dan memeriksa update APK lewat GitHub, jadi alamat tunnel yang berubah tidak perlu lagi disalin manual ke aplikasi. Login, draf, dan pengaturan tetap tersimpan.",
+    "apkUrl": "https://github.com/mry27-debug/helpdesk-bpsi-update/releases/download/v2.3.0/Helpdesk-BPSI-v2.3.0.apk",
+    "apkSize": 974161,
+    "apkSha256": "f8c4fc492d47bda69bc4811242bc578a133e1f4df8dacf0c494cad9de0e1e739",
+    "publishedAt": "2026-12-21T06:15:56Z",
+    "serverUrl": "https://portrait-separate-covers-bob.trycloudflare.com",
+    "serverUpdatedAt": "2026-12-21T06:15:56Z"
+}
