@@ -1,14 +1,14 @@
 {
     "schemaVersion": 1,
-    "latestVersionName": "2.3.2",
-    "latestVersionCode": 28,
+    "latestVersionName": "2.9.0",
+    "latestVersionCode": 29,
     "minSupportedVersionCode": 26,
     "updateLevel": "normal",
-    "changelog": "Helpdesk BPSI v2.3.2: alamat server tunnel kini diperbarui otomatis dari GitHub setiap aplikasi dibuka dan sebelum Tes Koneksi/login, tanpa menunggu jeda dan tanpa menyalin alamat manual. Bila alamat lama gagal, aplikasi mengambil alamat terbaru dan mencoba lagi otomatis. Ketuk Buka Download Update untuk mengunduh APK di browser, lalu ketuk berkas hasil unduhan untuk memasang menimpa tanpa uninstall. Login, draf, dan pengaturan tetap tersimpan.",
-    "apkUrl": "https://github.com/mry27-debug/helpdesk-bpsi-update/releases/download/v2.3.2/Helpdesk-BPSI-v2.3.2.apk",
-    "apkSize": 970065,
-    "apkSha256": "221a1501a75d6b56685136cdc1b9358de0b3ca1eb4f7a8d82939640279ed9a3f",
-    "publishedAt": "2026-12-21T07:58:06Z",
+    "changelog": "Helpdesk BPSI final trial v2.9.0: perbaikan keamanan dan keandalan hasil audit final (secret API mobile terpisah, simulator hanya lokal, sesi dan izin diperketat, keluar dari aplikasi mencabut sesi di server) serta penyempurnaan pengalaman pelapor, teknisi, dan admin. Ketuk Buka Download Update untuk mengunduh APK di browser, lalu ketuk berkas hasil unduhan untuk memasang menimpa tanpa uninstall. Login mungkin diminta sekali lagi setelah update server; draf dan pengaturan tetap tersimpan.",
+    "apkUrl": "https://github.com/mry27-debug/helpdesk-bpsi-update/releases/download/v2.9.0/Helpdesk-BPSI-v2.9.0.apk",
+    "apkSize": 1002914,
+    "apkSha256": "629a48d5084f00dab009cb40ae28228f0ce33a038522be60432d8d313a993fc5",
+    "publishedAt": "2026-12-21T12:56:54Z",
     "serverUrl": "https://momentum-girls-human-sat.trycloudflare.com",
     "serverUpdatedAt": "2026-12-21T07:45:58Z"
 }
