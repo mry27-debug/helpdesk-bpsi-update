@@ -1,14 +1,14 @@
 {
     "schemaVersion": 1,
-    "latestVersionName": "2.3.0",
-    "latestVersionCode": 26,
-    "minSupportedVersionCode": 25,
+    "latestVersionName": "2.3.1",
+    "latestVersionCode": 27,
+    "minSupportedVersionCode": 26,
     "updateLevel": "normal",
-    "changelog": "Helpdesk BPSI v2.3.0 (bootstrap): aplikasi otomatis mengambil alamat server trial terbaru dan memeriksa update APK lewat GitHub, jadi alamat tunnel yang berubah tidak perlu lagi disalin manual ke aplikasi. Login, draf, dan pengaturan tetap tersimpan.",
-    "apkUrl": "https://github.com/mry27-debug/helpdesk-bpsi-update/releases/download/v2.3.0/Helpdesk-BPSI-v2.3.0.apk",
-    "apkSize": 974161,
-    "apkSha256": "f8c4fc492d47bda69bc4811242bc578a133e1f4df8dacf0c494cad9de0e1e739",
-    "publishedAt": "2026-12-21T06:15:56Z",
+    "changelog": "Helpdesk BPSI v2.3.1: notifikasi pelapor hanya untuk update yang belum dibaca (update lama tidak muncul lagi setiap login), logo UMG di Tentang Aplikasi, form verifikasi lebih ringkas dengan indikator langkah, dan profil pelapor tersimpan di Pengaturan. Ketuk Buka Download Update untuk mengunduh APK di browser, lalu ketuk berkas hasil unduhan untuk memasang menimpa tanpa uninstall. Login, draf, dan pengaturan tetap tersimpan.",
+    "apkUrl": "https://github.com/mry27-debug/helpdesk-bpsi-update/releases/download/v2.3.1/Helpdesk-BPSI-v2.3.1.apk",
+    "apkSize": 970065,
+    "apkSha256": "e5ad29f3068dda402c8423c72335ddeafc0be6a906f249e987c778ef49d16f54",
+    "publishedAt": "2026-12-21T07:01:14Z",
     "serverUrl": "https://retain-buddy-ntsc-bias.trycloudflare.com",
     "serverUpdatedAt": "2026-12-21T06:20:21Z"
 }
