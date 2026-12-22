@@ -1,14 +1,14 @@
 {
     "schemaVersion": 1,
-    "latestVersionName": "2.11.0",
-    "latestVersionCode": 33,
+    "latestVersionName": "2.11.1",
+    "latestVersionCode": 34,
     "minSupportedVersionCode": 26,
     "updateLevel": "normal",
-    "changelog": "Helpdesk BPSI final trial v2.11.0: agent Maintenance Yoyok/Muiz/Davi wajib ganti password + hubungkan WhatsApp OTP login pertama, menu Buat Akun Teknisi khusus Admin (buat/edit/nonaktif/reset password/cabut sesi/audit), ambil tiket eksklusif Baru-Diambil-Sedang Diproses-Selesai (hanya pengambil yang balas/proses/selesai, lepas/alih beralasan + riwayat), analitik jam Asia/Jakarta termasuk tiket malam. Ketuk Buka Download Update lalu pasang menimpa tanpa uninstall.",
-    "apkUrl": "https://github.com/mry27-debug/helpdesk-bpsi-update/releases/download/v2.11.0/Helpdesk-BPSI-v2.11.0.apk",
+    "changelog": "Helpdesk BPSI final trial v2.11.1: perbaikan update GitHub HTTP 404 - publisher wajib mengunggah dan memverifikasi APK (ukuran, SHA-256, unduhan publik) sebelum manifest diterbitkan; pesan file update belum tersedia lebih jelas. Ketuk Buka Download Update lalu pasang menimpa tanpa uninstall.",
+    "apkUrl": "https://github.com/mry27-debug/helpdesk-bpsi-update/releases/download/v2.11.1/Helpdesk-BPSI-v2.11.1.apk",
     "apkSize": 1031586,
-    "apkSha256": "c465f29085bd50e3ceb6621797766515a7963a66b83d5260f2a6248c1b2a0565",
-    "publishedAt": "2026-12-22T13:50:39Z",
+    "apkSha256": "bc0e814c919f0ac7b43eb54572e212a1d9a1c271f1b6cf223d82b7761944f3c7",
+    "publishedAt": "2026-12-22T14:02:54Z",
     "serverUrl": "https://assembled-speak-provinces-tin.trycloudflare.com",
     "serverUpdatedAt": "2026-12-22T13:52:22Z"
 }
