@@ -1,14 +1,14 @@
 {
     "schemaVersion": 1,
-    "latestVersionName": "2.10.0",
-    "latestVersionCode": 30,
+    "latestVersionName": "2.10.1",
+    "latestVersionCode": 31,
     "minSupportedVersionCode": 26,
     "updateLevel": "normal",
-    "changelog": "Helpdesk BPSI final trial v2.10.0: login pelapor khusus tendik/dosen memakai NIP + Password Aplikasi + OTP WhatsApp, unit terkunci dari pendaftaran, ubah unit lewat persetujuan admin, tampilan lebih simple dengan warna soft UMG, dan clean slate data pelapor lama. Ketuk Buka Download Update lalu pasang menimpa tanpa uninstall. Sesi pelapor lama dibersihkan, silakan Buat Akun dengan NIP.",
-    "apkUrl": "https://github.com/mry27-debug/helpdesk-bpsi-update/releases/download/v2.10.0/Helpdesk-BPSI-v2.10.0.apk",
+    "changelog": "Helpdesk BPSI final trial v2.10.1: tampilan awal Masuk sebagai dua kartu Pelapor/Teknisi yang elegan, header beranda pelapor langsung nama dosen/tendik tebal, dan tampilan bawaan instalasi baru terang (pilihan gelap tersimpan tetap dihormati). Ketuk Buka Download Update lalu pasang menimpa tanpa uninstall.",
+    "apkUrl": "https://github.com/mry27-debug/helpdesk-bpsi-update/releases/download/v2.10.1/Helpdesk-BPSI-v2.10.1.apk",
     "apkSize": 1002914,
-    "apkSha256": "ba7ee5c78dad6f93e7b029912d296f9087732cc2e835d6d56cad8d419da667bb",
-    "publishedAt": "2026-12-22T11:35:18Z",
+    "apkSha256": "348e28fe557481fd2274d7c40074c6b40f2b1a25b70576d4b31e21e321888860",
+    "publishedAt": "2026-12-22T12:08:33Z",
     "serverUrl": "https://belfast-bonds-minimal-conflict.trycloudflare.com",
     "serverUpdatedAt": "2026-12-22T11:37:19Z"
 }
