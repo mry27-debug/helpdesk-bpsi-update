@@ -1,14 +1,14 @@
 {
     "schemaVersion": 1,
-    "latestVersionName": "2.10.2",
-    "latestVersionCode": 32,
+    "latestVersionName": "2.11.0",
+    "latestVersionCode": 33,
     "minSupportedVersionCode": 26,
     "updateLevel": "normal",
-    "changelog": "Helpdesk BPSI final trial v2.10.2: menu teknisi grid kartu elegan seperti Masuk sebagai (badge tiket/tugas/pengajuan unit, KPI ringkas, Buat Tugas Baru kartu lebar), header langsung nama teknisi tebal, filter Daftar Tiket & Daftar Tugas default netral tanpa chip terpilih (klik untuk filter, klik lagi melepas), alamat server/sesi di Pengaturan. Ketuk Buka Download Update lalu pasang menimpa tanpa uninstall.",
-    "apkUrl": "https://github.com/mry27-debug/helpdesk-bpsi-update/releases/download/v2.10.2/Helpdesk-BPSI-v2.10.2.apk",
-    "apkSize": 1007010,
-    "apkSha256": "d4a2ae952bb9c1cd7c58958309a5dc44b31114b921533738b65c98b56a2c2b67",
-    "publishedAt": "2026-12-22T12:36:53Z",
+    "changelog": "Helpdesk BPSI final trial v2.11.0: agent Maintenance Yoyok/Muiz/Davi wajib ganti password + hubungkan WhatsApp OTP login pertama, menu Buat Akun Teknisi khusus Admin (buat/edit/nonaktif/reset password/cabut sesi/audit), ambil tiket eksklusif Baru-Diambil-Sedang Diproses-Selesai (hanya pengambil yang balas/proses/selesai, lepas/alih beralasan + riwayat), analitik jam Asia/Jakarta termasuk tiket malam. Ketuk Buka Download Update lalu pasang menimpa tanpa uninstall.",
+    "apkUrl": "https://github.com/mry27-debug/helpdesk-bpsi-update/releases/download/v2.11.0/Helpdesk-BPSI-v2.11.0.apk",
+    "apkSize": 1031586,
+    "apkSha256": "c465f29085bd50e3ceb6621797766515a7963a66b83d5260f2a6248c1b2a0565",
+    "publishedAt": "2026-12-22T13:50:39Z",
     "serverUrl": "https://belfast-bonds-minimal-conflict.trycloudflare.com",
     "serverUpdatedAt": "2026-12-22T11:37:19Z"
 }
