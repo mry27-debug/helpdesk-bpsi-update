@@ -1,14 +1,14 @@
 {
     "schemaVersion": 1,
-    "latestVersionName": "2.10.1",
-    "latestVersionCode": 31,
+    "latestVersionName": "2.10.2",
+    "latestVersionCode": 32,
     "minSupportedVersionCode": 26,
     "updateLevel": "normal",
-    "changelog": "Helpdesk BPSI final trial v2.10.1: tampilan awal Masuk sebagai dua kartu Pelapor/Teknisi yang elegan, header beranda pelapor langsung nama dosen/tendik tebal, dan tampilan bawaan instalasi baru terang (pilihan gelap tersimpan tetap dihormati). Ketuk Buka Download Update lalu pasang menimpa tanpa uninstall.",
-    "apkUrl": "https://github.com/mry27-debug/helpdesk-bpsi-update/releases/download/v2.10.1/Helpdesk-BPSI-v2.10.1.apk",
-    "apkSize": 1002914,
-    "apkSha256": "348e28fe557481fd2274d7c40074c6b40f2b1a25b70576d4b31e21e321888860",
-    "publishedAt": "2026-12-22T12:08:33Z",
+    "changelog": "Helpdesk BPSI final trial v2.10.2: menu teknisi grid kartu elegan seperti Masuk sebagai (badge tiket/tugas/pengajuan unit, KPI ringkas, Buat Tugas Baru kartu lebar), header langsung nama teknisi tebal, filter Daftar Tiket & Daftar Tugas default netral tanpa chip terpilih (klik untuk filter, klik lagi melepas), alamat server/sesi di Pengaturan. Ketuk Buka Download Update lalu pasang menimpa tanpa uninstall.",
+    "apkUrl": "https://github.com/mry27-debug/helpdesk-bpsi-update/releases/download/v2.10.2/Helpdesk-BPSI-v2.10.2.apk",
+    "apkSize": 1007010,
+    "apkSha256": "d4a2ae952bb9c1cd7c58958309a5dc44b31114b921533738b65c98b56a2c2b67",
+    "publishedAt": "2026-12-22T12:36:53Z",
     "serverUrl": "https://belfast-bonds-minimal-conflict.trycloudflare.com",
     "serverUpdatedAt": "2026-12-22T11:37:19Z"
 }
