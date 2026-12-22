@@ -1,14 +1,14 @@
 {
     "schemaVersion": 1,
-    "latestVersionName": "2.9.0",
-    "latestVersionCode": 29,
+    "latestVersionName": "2.10.0",
+    "latestVersionCode": 30,
     "minSupportedVersionCode": 26,
     "updateLevel": "normal",
-    "changelog": "Helpdesk BPSI final trial v2.9.0: perbaikan keamanan dan keandalan hasil audit final (secret API mobile terpisah, simulator hanya lokal, sesi dan izin diperketat, keluar dari aplikasi mencabut sesi di server) serta penyempurnaan pengalaman pelapor, teknisi, dan admin. Ketuk Buka Download Update untuk mengunduh APK di browser, lalu ketuk berkas hasil unduhan untuk memasang menimpa tanpa uninstall. Login mungkin diminta sekali lagi setelah update server; draf dan pengaturan tetap tersimpan.",
-    "apkUrl": "https://github.com/mry27-debug/helpdesk-bpsi-update/releases/download/v2.9.0/Helpdesk-BPSI-v2.9.0.apk",
+    "changelog": "Helpdesk BPSI final trial v2.10.0: login pelapor khusus tendik/dosen memakai NIP + Password Aplikasi + OTP WhatsApp, unit terkunci dari pendaftaran, ubah unit lewat persetujuan admin, tampilan lebih simple dengan warna soft UMG, dan clean slate data pelapor lama. Ketuk Buka Download Update lalu pasang menimpa tanpa uninstall. Sesi pelapor lama dibersihkan, silakan Buat Akun dengan NIP.",
+    "apkUrl": "https://github.com/mry27-debug/helpdesk-bpsi-update/releases/download/v2.10.0/Helpdesk-BPSI-v2.10.0.apk",
     "apkSize": 1002914,
-    "apkSha256": "629a48d5084f00dab009cb40ae28228f0ce33a038522be60432d8d313a993fc5",
-    "publishedAt": "2026-12-21T12:56:54Z",
+    "apkSha256": "ba7ee5c78dad6f93e7b029912d296f9087732cc2e835d6d56cad8d419da667bb",
+    "publishedAt": "2026-12-22T11:35:18Z",
     "serverUrl": "https://man-spyware-guitars-strand.trycloudflare.com",
     "serverUpdatedAt": "2026-12-22T06:54:01Z"
 }
