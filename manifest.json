@@ -1,14 +1,14 @@
 {
     "schemaVersion": 1,
-    "latestVersionName": "2.11.1",
-    "latestVersionCode": 34,
+    "latestVersionName": "2.11.2",
+    "latestVersionCode": 35,
     "minSupportedVersionCode": 26,
     "updateLevel": "normal",
-    "changelog": "Helpdesk BPSI final trial v2.11.1: perbaikan update GitHub HTTP 404 - publisher wajib mengunggah dan memverifikasi APK (ukuran, SHA-256, unduhan publik) sebelum manifest diterbitkan; pesan file update belum tersedia lebih jelas. Ketuk Buka Download Update lalu pasang menimpa tanpa uninstall.",
-    "apkUrl": "https://github.com/mry27-debug/helpdesk-bpsi-update/releases/download/v2.11.1/Helpdesk-BPSI-v2.11.1.apk",
+    "changelog": "Helpdesk BPSI final trial v2.11.2: perbaikan Hubungkan WhatsApp agent - request OTP kini membawa token sesi teknisi hasil login ulang sesudah ganti password, sehingga OTP terkirim dan nomor tersimpan; sesi kedaluwarsa asli kembali ke login. Ketuk Buka Download Update lalu pasang menimpa tanpa uninstall.",
+    "apkUrl": "https://github.com/mry27-debug/helpdesk-bpsi-update/releases/download/v2.11.2/Helpdesk-BPSI-v2.11.2.apk",
     "apkSize": 1031586,
-    "apkSha256": "bc0e814c919f0ac7b43eb54572e212a1d9a1c271f1b6cf223d82b7761944f3c7",
-    "publishedAt": "2026-12-22T14:02:54Z",
+    "apkSha256": "b79e01068bb446d0e4f344455013a7864b53eb0db06f8137874c058577a13e86",
+    "publishedAt": "2026-12-22T14:14:47Z",
     "serverUrl": "https://assembled-speak-provinces-tin.trycloudflare.com",
     "serverUpdatedAt": "2026-12-22T13:52:22Z"
 }
