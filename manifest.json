@@ -1,14 +1,14 @@
 {
     "schemaVersion": 1,
-    "latestVersionName": "2.12.4",
-    "latestVersionCode": 40,
+    "latestVersionName": "2.12.5",
+    "latestVersionCode": 41,
     "minSupportedVersionCode": 26,
     "updateLevel": "normal",
-    "changelog": "Helpdesk BPSI final trial v2.12.4: ikon HP background navy gelap sama tampilan awal aplikasi, tulisan BPSI gradasi emas sesuai ikon H, Tentang Aplikasi logo UMG+BPSi tanpa kotak menyatu background satu frame, login/daftar/lupa password satu tombol utama + tautan ringkas + kembali panah + mata di dalam field, warna klik Setting hanya sesaat kembali netral. Pasang menimpa tanpa uninstall; data, akun, password, dan WhatsApp tetap.",
-    "apkUrl": "https://github.com/mry27-debug/helpdesk-bpsi-update/releases/download/v2.12.4/Helpdesk-BPSI-v2.12.4.apk",
+    "changelog": "Helpdesk BPSI final trial v2.12.5: perbaikan menu bawah (Beranda, Buat Laporan, Laporan Saya, Setting/Tiket/Tugas) yang di v2.12.4 hanya berubah warna saat diklik tetapi tidak berpindah halaman. Klik sekarang berpindah halaman dan warna aktif mengikuti halaman. Pasang menimpa tanpa uninstall; data, akun, password, dan WhatsApp tetap.",
+    "apkUrl": "https://github.com/mry27-debug/helpdesk-bpsi-update/releases/download/v2.12.5/Helpdesk-BPSI-v2.12.5.apk",
     "apkSize": 1077837,
-    "apkSha256": "5f622b57d5072e37da5d0985248d39f62094ad15a87a06d62b9f248d17905040",
-    "publishedAt": "2026-12-23T11:57:19Z",
+    "apkSha256": "21ce5a9359c1aab8aae04af7c281146b4ec5ed8f873efcfc831d1d669a27b43b",
+    "publishedAt": "2026-12-23T12:15:16Z",
     "serverUrl": "https://excel-shame-participating-wings.trycloudflare.com",
     "serverUpdatedAt": "2026-12-23T12:01:45Z"
 }
