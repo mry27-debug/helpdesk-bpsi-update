@@ -1,14 +1,14 @@
 {
     "schemaVersion": 1,
-    "latestVersionName": "2.12.8",
-    "latestVersionCode": 44,
+    "latestVersionName": "2.12.9",
+    "latestVersionCode": 45,
     "minSupportedVersionCode": 26,
     "updateLevel": "normal",
-    "changelog": "Helpdesk BPSI final trial v2.12.8: perbaikan tunnel untuk trial dengan dosen. Verifikasi DoH A/AAAA menampilkan NXDOMAIN/NODATA/IP dan hasil curl, log cloudflared registered/connected diringkas, QUIC yang hostname-nya belum terdaftar otomatis diulang sekali dengan protokol HTTP/2, ada 4B-TUNNEL-HTTP2.bat manual, dan alamat didaftarkan ke GitHub hanya setelah ping publik terbukti. Pasang menimpa tanpa uninstall; data, akun, password, dan WhatsApp tetap.",
-    "apkUrl": "https://github.com/mry27-debug/helpdesk-bpsi-update/releases/download/v2.12.8/Helpdesk-BPSI-v2.12.8.apk",
+    "changelog": "Helpdesk BPSI final trial v2.12.9: tunnel cadangan non-Cloudflare untuk trial dengan dosen. Bila cloudflared berhenti sebelum registered/connected, tunnel otomatis beralih ke Pinggy lalu Serveo via OpenSSH Windows port 443 tanpa akun (4C-TUNNEL-CADANGAN.bat manual), alamat HTTPS diverifikasi ping publik lalu didaftarkan ke GitHub, aplikasi menerima alamat pinggy.link/serveousercontent.com, tunnel kedaluwarsa otomatis dinyalakan ulang dan alamat barunya didaftarkan lagi. Diagnosa kini memuat ekor tunnel.log, versi cloudflared, dan kategori exit. Pasang menimpa tanpa uninstall; data, akun, password, dan WhatsApp tetap.",
+    "apkUrl": "https://github.com/mry27-debug/helpdesk-bpsi-update/releases/download/v2.12.9/Helpdesk-BPSI-v2.12.9.apk",
     "apkSize": 1077837,
-    "apkSha256": "93d9868373003afa40bf4c4dae43c4257360580cc4e52466ce7e58decbdc21a9",
-    "publishedAt": "2026-12-23T13:06:09Z",
+    "apkSha256": "0b418a797007b577773a26de00889df872bc9971c9794c74aebedae459e8f067",
+    "publishedAt": "2026-12-23T13:21:52Z",
     "serverUrl": "https://18a018cbafe299c5-125-164-81-230.serveousercontent.com",
     "serverUpdatedAt": "2026-12-23T13:17:53Z"
 }
