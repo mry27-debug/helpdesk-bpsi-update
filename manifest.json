@@ -1,14 +1,14 @@
 {
     "schemaVersion": 1,
-    "latestVersionName": "2.12.6",
-    "latestVersionCode": 42,
+    "latestVersionName": "2.12.7",
+    "latestVersionCode": 43,
     "minSupportedVersionCode": 26,
     "updateLevel": "normal",
-    "changelog": "Helpdesk BPSI final trial v2.12.6: perbaikan ikon mata sembunyikan/lihat password yang hilang di dalam field (login pelapor, daftar, lupa password, login teknisi/Admin, ganti password). Mata retro sekarang selalu terlihat dan bisa diklik untuk tampil/sembunyi. Pasang menimpa tanpa uninstall; data, akun, password, dan WhatsApp tetap.",
-    "apkUrl": "https://github.com/mry27-debug/helpdesk-bpsi-update/releases/download/v2.12.6/Helpdesk-BPSI-v2.12.6.apk",
+    "changelog": "Helpdesk BPSI final trial v2.12.7: perbaikan tunnel Cloudflare yang dinyatakan gagal karena DNS hostname baru belum menyebar. Verifikasi ping publik sekarang sabar sampai 3 menit, tunnel tidak dibunuh saat DNS belum resolve, cache DNS dibersihkan sekali, fallback DoH 1.1.1.1 untuk verifikasi, dan kategori kegagalan dibedakan. Pasang menimpa tanpa uninstall; data, akun, password, dan WhatsApp tetap.",
+    "apkUrl": "https://github.com/mry27-debug/helpdesk-bpsi-update/releases/download/v2.12.7/Helpdesk-BPSI-v2.12.7.apk",
     "apkSize": 1077837,
-    "apkSha256": "6927d3b2846e6559fa2d5b355caf6d6150539c44d786e11598190dcad4df6897",
-    "publishedAt": "2026-12-23T12:46:04Z",
+    "apkSha256": "52c3de4f1ddb23cdc816f884d893d3448392d9837ed64895647e50f62ed9c832",
+    "publishedAt": "2026-12-23T12:54:41Z",
     "serverUrl": "https://excel-shame-participating-wings.trycloudflare.com",
     "serverUpdatedAt": "2026-12-23T12:01:45Z"
 }
