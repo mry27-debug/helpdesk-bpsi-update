@@ -1,14 +1,14 @@
 {
     "schemaVersion": 1,
-    "latestVersionName": "2.12.7",
-    "latestVersionCode": 43,
+    "latestVersionName": "2.12.8",
+    "latestVersionCode": 44,
     "minSupportedVersionCode": 26,
     "updateLevel": "normal",
-    "changelog": "Helpdesk BPSI final trial v2.12.7: perbaikan tunnel Cloudflare yang dinyatakan gagal karena DNS hostname baru belum menyebar. Verifikasi ping publik sekarang sabar sampai 3 menit, tunnel tidak dibunuh saat DNS belum resolve, cache DNS dibersihkan sekali, fallback DoH 1.1.1.1 untuk verifikasi, dan kategori kegagalan dibedakan. Pasang menimpa tanpa uninstall; data, akun, password, dan WhatsApp tetap.",
-    "apkUrl": "https://github.com/mry27-debug/helpdesk-bpsi-update/releases/download/v2.12.7/Helpdesk-BPSI-v2.12.7.apk",
+    "changelog": "Helpdesk BPSI final trial v2.12.8: perbaikan tunnel untuk trial dengan dosen. Verifikasi DoH A/AAAA menampilkan NXDOMAIN/NODATA/IP dan hasil curl, log cloudflared registered/connected diringkas, QUIC yang hostname-nya belum terdaftar otomatis diulang sekali dengan protokol HTTP/2, ada 4B-TUNNEL-HTTP2.bat manual, dan alamat didaftarkan ke GitHub hanya setelah ping publik terbukti. Pasang menimpa tanpa uninstall; data, akun, password, dan WhatsApp tetap.",
+    "apkUrl": "https://github.com/mry27-debug/helpdesk-bpsi-update/releases/download/v2.12.8/Helpdesk-BPSI-v2.12.8.apk",
     "apkSize": 1077837,
-    "apkSha256": "52c3de4f1ddb23cdc816f884d893d3448392d9837ed64895647e50f62ed9c832",
-    "publishedAt": "2026-12-23T12:54:41Z",
+    "apkSha256": "93d9868373003afa40bf4c4dae43c4257360580cc4e52466ce7e58decbdc21a9",
+    "publishedAt": "2026-12-23T13:06:09Z",
     "serverUrl": "https://excel-shame-participating-wings.trycloudflare.com",
     "serverUpdatedAt": "2026-12-23T12:01:45Z"
 }
