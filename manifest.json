@@ -1,14 +1,14 @@
 {
     "schemaVersion": 1,
-    "latestVersionName": "2.11.2",
-    "latestVersionCode": 35,
+    "latestVersionName": "2.12.0",
+    "latestVersionCode": 36,
     "minSupportedVersionCode": 26,
     "updateLevel": "normal",
-    "changelog": "Helpdesk BPSI final trial v2.11.2: perbaikan Hubungkan WhatsApp agent - request OTP kini membawa token sesi teknisi hasil login ulang sesudah ganti password, sehingga OTP terkirim dan nomor tersimpan; sesi kedaluwarsa asli kembali ke login. Ketuk Buka Download Update lalu pasang menimpa tanpa uninstall.",
-    "apkUrl": "https://github.com/mry27-debug/helpdesk-bpsi-update/releases/download/v2.11.2/Helpdesk-BPSI-v2.11.2.apk",
-    "apkSize": 1031586,
-    "apkSha256": "b79e01068bb446d0e4f344455013a7864b53eb0db06f8137874c058577a13e86",
-    "publishedAt": "2026-12-22T14:14:47Z",
+    "changelog": "Helpdesk BPSI final trial v2.12.0: login awal Retro Biru satu frame kartu netral, OTP 6 kotak, beranda pelapor kotak identitas NIP/unit terkunci dan menu rata kiri, tab bawah ikon retro besar, lonceng kanan atas untuk semua notifikasi tiket/update/sistem, dan update diunduh+diverifikasi langsung di aplikasi lalu installer sistem Android (tanpa browser utama). Pasang menimpa tanpa uninstall.",
+    "apkUrl": "https://github.com/mry27-debug/helpdesk-bpsi-update/releases/download/v2.12.0/Helpdesk-BPSI-v2.12.0.apk",
+    "apkSize": 1048500,
+    "apkSha256": "d422a7c3aa9de2dd3de02df679bc00d2b3bd5a015d6868d67c73545c83355213",
+    "publishedAt": "2026-12-23T04:50:33Z",
     "serverUrl": "https://singer-surname-cave-declaration.trycloudflare.com",
     "serverUpdatedAt": "2026-12-23T01:45:40Z"
 }
