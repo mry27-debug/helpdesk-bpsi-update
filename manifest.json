@@ -1,14 +1,14 @@
 {
     "schemaVersion": 1,
-    "latestVersionName": "2.12.5",
-    "latestVersionCode": 41,
+    "latestVersionName": "2.12.6",
+    "latestVersionCode": 42,
     "minSupportedVersionCode": 26,
     "updateLevel": "normal",
-    "changelog": "Helpdesk BPSI final trial v2.12.5: perbaikan menu bawah (Beranda, Buat Laporan, Laporan Saya, Setting/Tiket/Tugas) yang di v2.12.4 hanya berubah warna saat diklik tetapi tidak berpindah halaman. Klik sekarang berpindah halaman dan warna aktif mengikuti halaman. Pasang menimpa tanpa uninstall; data, akun, password, dan WhatsApp tetap.",
-    "apkUrl": "https://github.com/mry27-debug/helpdesk-bpsi-update/releases/download/v2.12.5/Helpdesk-BPSI-v2.12.5.apk",
+    "changelog": "Helpdesk BPSI final trial v2.12.6: perbaikan ikon mata sembunyikan/lihat password yang hilang di dalam field (login pelapor, daftar, lupa password, login teknisi/Admin, ganti password). Mata retro sekarang selalu terlihat dan bisa diklik untuk tampil/sembunyi. Pasang menimpa tanpa uninstall; data, akun, password, dan WhatsApp tetap.",
+    "apkUrl": "https://github.com/mry27-debug/helpdesk-bpsi-update/releases/download/v2.12.6/Helpdesk-BPSI-v2.12.6.apk",
     "apkSize": 1077837,
-    "apkSha256": "21ce5a9359c1aab8aae04af7c281146b4ec5ed8f873efcfc831d1d669a27b43b",
-    "publishedAt": "2026-12-23T12:15:16Z",
+    "apkSha256": "6927d3b2846e6559fa2d5b355caf6d6150539c44d786e11598190dcad4df6897",
+    "publishedAt": "2026-12-23T12:46:04Z",
     "serverUrl": "https://excel-shame-participating-wings.trycloudflare.com",
     "serverUpdatedAt": "2026-12-23T12:01:45Z"
 }
