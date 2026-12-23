@@ -1,14 +1,14 @@
 {
     "schemaVersion": 1,
-    "latestVersionName": "2.12.0",
-    "latestVersionCode": 36,
+    "latestVersionName": "2.12.1",
+    "latestVersionCode": 37,
     "minSupportedVersionCode": 26,
     "updateLevel": "normal",
-    "changelog": "Helpdesk BPSI final trial v2.12.0: login awal Retro Biru satu frame kartu netral, OTP 6 kotak, beranda pelapor kotak identitas NIP/unit terkunci dan menu rata kiri, tab bawah ikon retro besar, lonceng kanan atas untuk semua notifikasi tiket/update/sistem, dan update diunduh+diverifikasi langsung di aplikasi lalu installer sistem Android (tanpa browser utama). Pasang menimpa tanpa uninstall.",
-    "apkUrl": "https://github.com/mry27-debug/helpdesk-bpsi-update/releases/download/v2.12.0/Helpdesk-BPSI-v2.12.0.apk",
+    "changelog": "Helpdesk BPSI final trial v2.12.1: login awal komposisi tengah varian B (ikon H lebih kecil dan lega tanpa frame, background ikon menyatu warna dasar, Helpdesk BPSI di bawah ikon, kartu Pelapor/Teknisi netral), lonceng notifikasi hanya sesudah masuk (tidak di login awal/login/OTP), selebihnya sama v2.12.0: OTP 6 kotak, beranda pelapor identitas NIP/unit terkunci, tab retro, update diunduh+diverifikasi di aplikasi lalu installer sistem. Pasang menimpa tanpa uninstall.",
+    "apkUrl": "https://github.com/mry27-debug/helpdesk-bpsi-update/releases/download/v2.12.1/Helpdesk-BPSI-v2.12.1.apk",
     "apkSize": 1048500,
-    "apkSha256": "d422a7c3aa9de2dd3de02df679bc00d2b3bd5a015d6868d67c73545c83355213",
-    "publishedAt": "2026-12-23T04:50:33Z",
+    "apkSha256": "530547a2597ff09bd4be3643f49094b08c7a421bdcb078010f857ffb62ca24fd",
+    "publishedAt": "2026-12-23T05:14:21Z",
     "serverUrl": "https://singer-surname-cave-declaration.trycloudflare.com",
     "serverUpdatedAt": "2026-12-23T01:45:40Z"
 }
