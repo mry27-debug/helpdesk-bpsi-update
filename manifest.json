@@ -1,14 +1,14 @@
 {
     "schemaVersion": 1,
-    "latestVersionName": "2.12.3",
-    "latestVersionCode": 39,
+    "latestVersionName": "2.12.4",
+    "latestVersionCode": 40,
     "minSupportedVersionCode": 26,
     "updateLevel": "normal",
-    "changelog": "Helpdesk BPSI final trial v2.12.3: splash Retro Biru terang hanya ikon H tanpa kotak, ikon HP background biru muda, Pengaturan pelapor kartu rapi + dropdown + panduan onboarding sekali install pertama dan panduan lengkap, Laporkan Bug cerita bebas ke tiket internal Programmer+Admin (pengguna hanya konfirmasi terkirim, offline antre), login Admin zahwa/Super Admin Mry lewat Teknisi dengan OTP WhatsApp wajib setiap login, Tentang Aplikasi satu frame. Pasang menimpa tanpa uninstall; installer meminta password awal Admin/Super Admin secara tersamar.",
-    "apkUrl": "https://github.com/mry27-debug/helpdesk-bpsi-update/releases/download/v2.12.3/Helpdesk-BPSI-v2.12.3.apk",
-    "apkSize": 1073741,
-    "apkSha256": "cca3a6e29a54baf461ad16c93c0a1218a41006a110e1c63f48656d5e7d2e4c07",
-    "publishedAt": "2026-12-23T11:14:44Z",
+    "changelog": "Helpdesk BPSI final trial v2.12.4: ikon HP background navy gelap sama tampilan awal aplikasi, tulisan BPSI gradasi emas sesuai ikon H, Tentang Aplikasi logo UMG+BPSi tanpa kotak menyatu background satu frame, login/daftar/lupa password satu tombol utama + tautan ringkas + kembali panah + mata di dalam field, warna klik Setting hanya sesaat kembali netral. Pasang menimpa tanpa uninstall; data, akun, password, dan WhatsApp tetap.",
+    "apkUrl": "https://github.com/mry27-debug/helpdesk-bpsi-update/releases/download/v2.12.4/Helpdesk-BPSI-v2.12.4.apk",
+    "apkSize": 1077837,
+    "apkSha256": "5f622b57d5072e37da5d0985248d39f62094ad15a87a06d62b9f248d17905040",
+    "publishedAt": "2026-12-23T11:57:19Z",
     "serverUrl": "https://headlines-gibraltar-segments-independent.trycloudflare.com",
     "serverUpdatedAt": "2026-12-23T11:16:42Z"
 }
