@@ -1,14 +1,14 @@
 {
     "schemaVersion": 1,
-    "latestVersionName": "2.13.1",
-    "latestVersionCode": 47,
+    "latestVersionName": "2.13.2",
+    "latestVersionCode": 48,
     "minSupportedVersionCode": 26,
     "updateLevel": "normal",
-    "changelog": "Helpdesk BPSI v2.13.1: aksen emas tipis elegan seluruh menu Pelapor dan layar awal pilih Pelapor/Teknisi. Tombol utama gradasi emas teks navy, tombol kedua garis emas tipis teks emas, pilihan terpilih/label penting/angka ringkasan/garis kotak emas; Keluar tetap merah dan Hapus Foto merah lembut. Kartu peran default netral garis emas tipis dan beraksen emas saat ditekan, tanpa lonceng di layar awal. Fungsi, bottom nav, mata password, update di dalam aplikasi, dan tunnel Cloudflare v2.13.0 dipertahankan. Pasang menimpa tanpa uninstall; data, akun, password, dan WhatsApp tetap.",
-    "apkUrl": "https://github.com/mry27-debug/helpdesk-bpsi-update/releases/download/v2.13.1/Helpdesk-BPSI-v2.13.1.apk",
+    "changelog": "Helpdesk BPSI v2.13.2: aksen emas tipis elegan menu Teknisi sama seperti Pelapor (login teknisi/admin, wajib ganti password, hubungkan WhatsApp, beranda, daftar tiket, detail tiket, tugas, analitik, menu khusus Admin/Direktori NIP/agent/ubah unit, pengaturan teknisi) dan lonceng full gradasi emas di semua header sesudah masuk Pelapor+Teknisi, badge merah tetap, tanpa lonceng di login awal/auth. Tombol utama gradasi emas teks navy, tombol kedua garis emas tipis teks emas, chip terpilih/KPI/label/garis kartu emas; Keluar dan hapus tetap merah. Ditambah 5 user dummy Pelapor baru (total 9 dummy dosen/tendik beda unit, daftar di USER-DUMMY-TRIAL.txt; Buat Akun sendiri + OTP WhatsApp masing-masing, seed idempotent tidak menimpa akun terdaftar). Claim eksklusif, bottom nav, mata password, update di dalam aplikasi, dan tunnel Cloudflare dipertahankan. Pasang menimpa tanpa uninstall; data, akun, password, dan WhatsApp tetap.",
+    "apkUrl": "https://github.com/mry27-debug/helpdesk-bpsi-update/releases/download/v2.13.2/Helpdesk-BPSI-v2.13.2.apk",
     "apkSize": 1077837,
-    "apkSha256": "c086ef607b95ab90334e74547df965597eaa54687c42c5ff8a570706a970e9b5",
-    "publishedAt": "2026-12-24T08:13:19Z",
+    "apkSha256": "13e4ba233f1c054fbf5dd506398e9bba12250e1e13e7e8cbc36330c76c096cfa",
+    "publishedAt": "2026-12-24T08:25:23Z",
     "serverUrl": "https://refinance-mariah-receptors-ware.trycloudflare.com",
     "serverUpdatedAt": "2026-12-24T07:44:50Z"
 }
