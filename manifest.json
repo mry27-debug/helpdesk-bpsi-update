@@ -1,14 +1,14 @@
 {
     "schemaVersion": 1,
-    "latestVersionName": "2.13.0",
-    "latestVersionCode": 46,
+    "latestVersionName": "2.13.1",
+    "latestVersionCode": 47,
     "minSupportedVersionCode": 26,
     "updateLevel": "normal",
-    "changelog": "Helpdesk BPSI final trial v2.13.0: Cloudflare jadi tunnel utama lagi karena tunnel cadangan Pinggy/Serveo tidak stabil sering putus. cloudflared dipin ke rilis resmi 2026.12.2 dan diverifikasi SHA-256 (binary lama di PC diganti otomatis), mode utama HTTP/2 edge IPv4 dengan fallback QUIC, tunnel putus otomatis dinyalakan ulang dan alamat barunya diverifikasi lalu didaftarkan ke GitHub. Tunnel cadangan 4C tetap ada tetapi hanya dipakai bila Cloudflare gagal 3 putaran berturut-turut. Webhook Fonnte tetap diperbarui manual bila alamat berubah. Pasang menimpa tanpa uninstall; data, akun, password, dan WhatsApp tetap.",
-    "apkUrl": "https://github.com/mry27-debug/helpdesk-bpsi-update/releases/download/v2.13.0/Helpdesk-BPSI-v2.13.0.apk",
+    "changelog": "Helpdesk BPSI v2.13.1: aksen emas tipis elegan seluruh menu Pelapor dan layar awal pilih Pelapor/Teknisi. Tombol utama gradasi emas teks navy, tombol kedua garis emas tipis teks emas, pilihan terpilih/label penting/angka ringkasan/garis kotak emas; Keluar tetap merah dan Hapus Foto merah lembut. Kartu peran default netral garis emas tipis dan beraksen emas saat ditekan, tanpa lonceng di layar awal. Fungsi, bottom nav, mata password, update di dalam aplikasi, dan tunnel Cloudflare v2.13.0 dipertahankan. Pasang menimpa tanpa uninstall; data, akun, password, dan WhatsApp tetap.",
+    "apkUrl": "https://github.com/mry27-debug/helpdesk-bpsi-update/releases/download/v2.13.1/Helpdesk-BPSI-v2.13.1.apk",
     "apkSize": 1077837,
-    "apkSha256": "4aaff092fc743fd694831b6b627a7f467fb7fa01711ef9325f57dd101bb0829b",
-    "publishedAt": "2026-12-23T14:08:23Z",
+    "apkSha256": "c086ef607b95ab90334e74547df965597eaa54687c42c5ff8a570706a970e9b5",
+    "publishedAt": "2026-12-24T08:13:19Z",
     "serverUrl": "https://refinance-mariah-receptors-ware.trycloudflare.com",
     "serverUpdatedAt": "2026-12-24T07:44:50Z"
 }
