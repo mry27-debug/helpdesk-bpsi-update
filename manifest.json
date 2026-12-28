@@ -1,14 +1,14 @@
 {
     "schemaVersion": 1,
-    "latestVersionName": "2.13.2",
-    "latestVersionCode": 48,
+    "latestVersionName": "2.13.3",
+    "latestVersionCode": 49,
     "minSupportedVersionCode": 26,
     "updateLevel": "normal",
-    "changelog": "Helpdesk BPSI v2.13.2: aksen emas tipis elegan menu Teknisi sama seperti Pelapor (login teknisi/admin, wajib ganti password, hubungkan WhatsApp, beranda, daftar tiket, detail tiket, tugas, analitik, menu khusus Admin/Direktori NIP/agent/ubah unit, pengaturan teknisi) dan lonceng full gradasi emas di semua header sesudah masuk Pelapor+Teknisi, badge merah tetap, tanpa lonceng di login awal/auth. Tombol utama gradasi emas teks navy, tombol kedua garis emas tipis teks emas, chip terpilih/KPI/label/garis kartu emas; Keluar dan hapus tetap merah. Ditambah 5 user dummy Pelapor baru (total 9 dummy dosen/tendik beda unit, daftar di USER-DUMMY-TRIAL.txt; Buat Akun sendiri + OTP WhatsApp masing-masing, seed idempotent tidak menimpa akun terdaftar). Claim eksklusif, bottom nav, mata password, update di dalam aplikasi, dan tunnel Cloudflare dipertahankan. Pasang menimpa tanpa uninstall; data, akun, password, dan WhatsApp tetap.",
-    "apkUrl": "https://github.com/mry27-debug/helpdesk-bpsi-update/releases/download/v2.13.2/Helpdesk-BPSI-v2.13.2.apk",
+    "changelog": "Helpdesk BPSI v2.13.3: akun teknisi Muiz dan Davi dihapus lalu dibuat ulang dengan nama sama sebagai Agent Maintenance atas permintaan admin (sekali jalan saat 1-INSTALL.bat dengan prompt password awal tersamar; backup database dulu; Yoyok, Mry, zahwa, dan teknisi lain tidak berubah). Password dan WhatsApp lama Muiz/Davi reset: login pertama wajib ganti password dan hubungkan WhatsApp via OTP. Claim tiket terbuka mereka dilepas tercatat agar bisa diambil agent lain; tiket selesai dan tugas dialihkan ke akun baru; riwayat audit dipertahankan. Install ulang sesudahnya tidak mengulang penghapusan. Pasang menimpa tanpa uninstall; data lain tetap.",
+    "apkUrl": "https://github.com/mry27-debug/helpdesk-bpsi-update/releases/download/v2.13.3/Helpdesk-BPSI-v2.13.3.apk",
     "apkSize": 1077837,
-    "apkSha256": "13e4ba233f1c054fbf5dd506398e9bba12250e1e13e7e8cbc36330c76c096cfa",
-    "publishedAt": "2026-12-24T08:25:23Z",
+    "apkSha256": "449a9b081de4e61c9f915857d98def5c32de0b04c1210255121d32159b2c5368",
+    "publishedAt": "2026-12-28T07:08:53Z",
     "serverUrl": "https://typically-change-analyst-sing.trycloudflare.com",
     "serverUpdatedAt": "2026-12-28T01:21:44Z"
 }
