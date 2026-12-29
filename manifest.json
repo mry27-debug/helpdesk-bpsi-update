@@ -1,14 +1,14 @@
 {
     "schemaVersion": 1,
-    "latestVersionName": "2.13.3",
-    "latestVersionCode": 49,
+    "latestVersionName": "2.13.4",
+    "latestVersionCode": 50,
     "minSupportedVersionCode": 26,
     "updateLevel": "normal",
-    "changelog": "Helpdesk BPSI v2.13.3: akun teknisi Muiz dan Davi dihapus lalu dibuat ulang dengan nama sama sebagai Agent Maintenance atas permintaan admin (sekali jalan saat 1-INSTALL.bat dengan prompt password awal tersamar; backup database dulu; Yoyok, Mry, zahwa, dan teknisi lain tidak berubah). Password dan WhatsApp lama Muiz/Davi reset: login pertama wajib ganti password dan hubungkan WhatsApp via OTP. Claim tiket terbuka mereka dilepas tercatat agar bisa diambil agent lain; tiket selesai dan tugas dialihkan ke akun baru; riwayat audit dipertahankan. Install ulang sesudahnya tidak mengulang penghapusan. Pasang menimpa tanpa uninstall; data lain tetap.",
-    "apkUrl": "https://github.com/mry27-debug/helpdesk-bpsi-update/releases/download/v2.13.3/Helpdesk-BPSI-v2.13.3.apk",
-    "apkSize": 1077837,
-    "apkSha256": "449a9b081de4e61c9f915857d98def5c32de0b04c1210255121d32159b2c5368",
-    "publishedAt": "2026-12-28T07:08:53Z",
+    "changelog": "Helpdesk BPSI v2.13.4: Kunci Trial Elegan. APK diobfuscate R8 (nama class/method diacak, kode mati dibuang, ukuran lebih kecil), APK yang diubah atau tanda tangannya beda ditolak dijalankan dengan pesan jelas, dan perangkat root/emulator/debugger diberi peringatan tanpa memblokir trial. Tampilan dan fungsi sama persis: login/OTP Pelapor dan Teknisi, tiket, dan update di dalam aplikasi tidak berubah. Pasang menimpa tanpa uninstall; data, sesi, dan akun tetap. Catatan jujur: tidak ada APK yang mustahil dibongkar, tetapi sekarang jauh lebih sulit dan tidak ada rahasia di dalam APK; hak akses tetap ditentukan server.",
+    "apkUrl": "https://github.com/mry27-debug/helpdesk-bpsi-update/releases/download/v2.13.4/Helpdesk-BPSI-v2.13.4.apk",
+    "apkSize": 1012301,
+    "apkSha256": "988f8b35d9b4cbc52ac7b813b6827392953c9316b11c1974ded00762b476fccc",
+    "publishedAt": "2026-12-29T01:29:33Z",
     "serverUrl": "https://typically-change-analyst-sing.trycloudflare.com",
     "serverUpdatedAt": "2026-12-28T01:21:44Z"
 }
